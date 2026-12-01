@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dot Pin — Orbit</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <div class="brand"><span class="logo">◉</span><div>Dot Pin<small>Personal workspace</small></div></div>
+    <button id="create" class="primary">＋ New pin</button>
+    <div class="rail-heading">ORBITS <button id="add-orbit" aria-label="New Orbit">＋</button></div>
+    <nav id="orbits" aria-label="Orbits"></nav>
+    <div class="rail-heading">WORKSPACE</div>
+    <button id="library" class="rail-item">▤ &nbsp; Pin library</button>
+    <details id="tools">
+      <summary>Workspace tools</summary>
+      <button id="projects" class="rail-item">Project Spaces</button>
+      <button id="tasks" class="rail-item">Tasks</button>
+      <button id="pages" class="rail-item">Pages</button>
+      <button id="mail" class="rail-item">Mail Hub</button>
+      <button id="launch" class="rail-item">Quick Launch</button>
+      <button id="patterns" class="rail-item">My Digital Patterns</button>
+    </details>
+    <div class="rail-footer"><span></span> Stored on this device</div>
+  </aside>
+  <main>
+    <header class="top"><span>Workspace <b>/</b> <strong id="crumb">Orbit</strong></span>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a pin…" aria-label="Find a pin"></label>
+    </header>
+    <section class="intro">
+      <div><p class="eyebrow">✦ &nbsp; ORBIT</p><h1 id="title">My Orbit</h1></div>
+      <button id="starter">✧ &nbsp; Add a starter Orbit</button>
+    </section>
+    <div class="toolbar">
+      <div><strong>Canvas</strong><span id="count"></span></div>
+      <div><label>Type <select id="filter" aria-label="Filter by type"><option value="">All pins</option></select></label>
+        <button id="reset-view">Reset view</button></div>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="viewport" tabindex="0" aria-label="Orbit canvas">
+      <div id="board">
+        <svg id="lines" aria-hidden="true"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9182cb"/></marker></defs><g></g></svg>
+        <div id="cards"></div>
+      </div>
+      <div id="empty" hidden><div>✦</div><h2>Your Orbit starts here</h2><p>Add a pin or load a starter Orbit.</p><button class="primary" id="empty-create">＋ New pin</button></div>
+    </div>
+    <footer><span>Drag a card to move it · Drag its dot to connect</span><span id="save-state"></span></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+</body>
+</html>

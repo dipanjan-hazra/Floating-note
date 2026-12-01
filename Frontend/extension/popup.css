@@ -1,0 +1,8 @@
+body{min-width:220px;margin:0;padding:16px;background:#f8f4ff;color:#272036;font:14px/1.5 'Segoe UI',system-ui,sans-serif}
+h1{margin:0 0 10px}
+button,input{font:inherit;border:1px solid #ded0f0;border-radius:8px;padding:7px}
+button{cursor:pointer;background:#6b44d8;color:#fff}
+#open{background:#fff;color:inherit}
+label{display:block;margin-top:12px}
+input{width:80px}
+p:empty{display:none}
